@@ -25,20 +25,29 @@ Tại đây có 2 lựa chọn để load Profiles là sử dụng **DEFAULT **h
 _Khi load các Profile đã cài trên Windows thì không cần thao tác chọn các mục này, để mặc định là được._ 
 
 >> Chrome Desktop - **Click Load** sẽ cho ra danh sách các profile trên máy > Điền **Tên Profile** sau đó ấn **Save** để sử dụng sau này.
+
 ![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/bdc18723-b8c4-489d-89cc-517d613deaf0)
 
 >> Khởi động lại tool để toàn bộ profile vừa lưu load trên tool.
+
 ![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/caacbace-e1a9-48d2-82f1-f838a08dd896)
 
 #### Load với trình duyệt bản Portable
 _Đối với các bàn Portable của trình duyệt, load đường dẫn như sau:_
-_Giả xử file Portable nằm ở **Desktop** (C:\Users\Admin\Desktop\GoogleChromePortable 01)_
+_Giả xử file Portable nằm ở **Desktop\List Chrome** (C:\Users\Admin\Desktop\List Chrome)_
 
-![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/398a57be-4f47-4167-8ba4-b8b52ca19c13)
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/ac310599-5805-4aec-96cb-c4bec6073a27)
 
+> Folder Path: là thư mục chứa các **thư mục Portable** (C:\Users\Admin\Desktop\List Chrome)
 
-> Folder Path: là thư mục chứa **User Data** (C:\Users\Admin\Desktop\GoogleChromePortable 01\Data\profile)
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/cf9d27af-1302-471d-924f-cec841e1adb3)
 
-> Execute: là thư mục chứa file lõi trình duyệt: GoogleChromePortable.exe (C:\Users\Admin\Desktop\GoogleChromePortable 01\GoogleChromePortable.exe)
+> Execute: là thư mục chứa file lõi trình duyệt: GoogleChromePortable.exe (C:\Users\Admin\Desktop\List Chrome\Portable 01\GoogleChromePortable.exe)
 
-Click **Load **để lấy danh sách Profile
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/82652e5d-370b-4aaa-a9ee-9a016758d904)
+
+Click **Load** để lấy danh sách Profile
+
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/b6ec211d-a84b-41b1-bbc4-4d965b16a4b9)
+
+**Đặt tên** cho nhóm Profile này rồi ấn **Save** để lưu sử dụng
