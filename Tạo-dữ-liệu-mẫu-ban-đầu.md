@@ -52,3 +52,7 @@ Click **Load** để lấy danh sách Profile
 
 >>**Đặt tên** cho nhóm Profile này rồi ấn **Save** để lưu sử dụng
 >> Khởi động lại tool để toàn bộ profile vừa lưu load trên tool.
+
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/5db8afc9-e57f-4b05-9e34-2430df6ad808)
+
+Làm tương tự với các trình duyệt Firefox, Edge...
