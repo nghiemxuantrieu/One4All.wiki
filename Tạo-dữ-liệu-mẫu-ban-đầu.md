@@ -87,6 +87,10 @@ Yêu cầu **MỞ** phần mềm **GPM login**, **OMNILOGIN** khi load cũng nh�
 
 ![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/b70ce1a8-0327-4296-93b9-949f158955f9)
 
+#### Load Profile của OMNILOGIN
+
+Làm tương tự như GPM...
+
 ### Danh sách các Profile đã tạo
 
 Danh sách các Profile được lưu với file excel hoặc text tại thư mục cài đặt **\\MAIN DATA\PROFILES\PROFILE DATA** của tool
