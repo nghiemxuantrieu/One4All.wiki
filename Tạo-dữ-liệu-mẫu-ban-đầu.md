@@ -17,4 +17,5 @@ Tại đây có 2 lựa chọn để load Profiles là sử dụng **DEFAULT **h
 * Với Phân loại DEFAULT có thể load các loại trình duyệt hỗ trợ như: Chrome, Firefox, Edge
 
 > Folder Path: là thư mục chứa **User Data**
+
 > Execute: là thư mục chứa file lõi trình duyệt: chrome.exe, firefox.exe, msedge.exe
