@@ -55,9 +55,28 @@ Click **Load** để lấy danh sách Profile
 
 ![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/5db8afc9-e57f-4b05-9e34-2430df6ad808)
 
-Làm tương tự với các trình duyệt Firefox, Edge...
+Làm tương tự với các trình duyệt **Firefox**, **Edge**...
 
-## Danh sách các Profile đã tạo
+### Load Profile bằng API của **GPM login**, **OMNILOGIN**
+Yêu cầu **MỞ** phần mềm **GPM login**, **OMNILOGIN** khi load cũng như khi sử dụng qua tool **One4All**
+
+#### Load Profile của  GPM login
+1. Chuẩn bị Profile cần load sang tool **One4All**, tại **tab quản lý nhóm** của **GPM login** đặt số thứ tự nhóm của các Profile cần load qua là **1**
+
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/75846c97-a507-4d03-9eca-4ae6a44ec4ee)
+
+2. Lấy API url tại tab Tài liệu API
+
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/32a6fbc5-ea84-4285-8680-86acc27a95bb)
+
+> Ở đây là: http://127.0.0.1:12339
+
+3. Qua tool **One4All** và tiến hành load Profile tại **Tab Profiles** > **Add Profiles  **
+
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/d34d6d3c-11d0-4efc-87fc-beb82464e992)
+
+
+### Danh sách các Profile đã tạo
 
 Danh sách các Profile được lưu với file excel hoặc text tại thư mục cài đặt **\\MAIN DATA\PROFILES\PROFILE DATA** của tool
 ![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/30180abc-c142-4d9a-819f-3b2e2c07005d)
