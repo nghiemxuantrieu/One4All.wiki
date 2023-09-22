@@ -30,6 +30,15 @@ _Khi load các Profile đã cài trên Windows thì không cần thao tác chọ
 >> Khởi động lại tool để toàn bộ profile vừa lưu load trên tool.
 ![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/caacbace-e1a9-48d2-82f1-f838a08dd896)
 
-
-
 #### Load với trình duyệt bản Portable
+_Đối với các bàn Portable của trình duyệt, load đường dẫn như sau:_
+_Giả xử file Portable nằm ở **Desktop** (C:\Users\Admin\Desktop\GoogleChromePortable 01)_
+
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/398a57be-4f47-4167-8ba4-b8b52ca19c13)
+
+
+> Folder Path: là thư mục chứa **User Data** (C:\Users\Admin\Desktop\GoogleChromePortable 01\Data\profile)
+
+> Execute: là thư mục chứa file lõi trình duyệt: GoogleChromePortable.exe (C:\Users\Admin\Desktop\GoogleChromePortable 01\GoogleChromePortable.exe)
+
+Click **Load **để lấy danh sách Profile
