@@ -21,3 +21,12 @@
 
 **Apply** và khởi động tool để bắt đầu sử dụng
 
+## Giao diện bạn đầu khi mở tool
+
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/29c63e02-80f1-4e8a-a2fb-b19939ab15be)
+
+## Giao diện sau khi nhập key bản quyền
+
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/4cd545c5-13a2-43c7-a0ad-cb0e8c48b871)
+
+
