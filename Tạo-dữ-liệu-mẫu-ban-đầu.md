@@ -25,8 +25,11 @@ Tại đây có 2 lựa chọn để load Profiles là sử dụng **DEFAULT **h
 _Khi load các Profile đã cài trên Windows thì không cần thao tác chọn các mục này, để mặc định là được._ 
 
 >> Chrome Desktop - **Click Load** sẽ cho ra danh sách các profile trên máy > Điền **Tên Profile** sau đó ấn **Save** để sử dụng sau này.
->> Khởi động lại tool để toàn bộ profile vừa lưu load trên tool.
 ![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/bdc18723-b8c4-489d-89cc-517d613deaf0)
+
+>> Khởi động lại tool để toàn bộ profile vừa lưu load trên tool.
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/caacbace-e1a9-48d2-82f1-f838a08dd896)
+
 
 
 #### Load với trình duyệt bản Portable
