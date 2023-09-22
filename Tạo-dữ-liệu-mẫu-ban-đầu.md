@@ -56,3 +56,8 @@ Click **Load** để lấy danh sách Profile
 ![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/5db8afc9-e57f-4b05-9e34-2430df6ad808)
 
 Làm tương tự với các trình duyệt Firefox, Edge...
+
+##Danh sách các Profile đã tạo
+
+Danh sách các Profile được lưu với file excel hoặc text tại thư mục cài đặt **\\MAIN DATA\PROFILES\PROFILE DATA** của tool
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/30180abc-c142-4d9a-819f-3b2e2c07005d)
