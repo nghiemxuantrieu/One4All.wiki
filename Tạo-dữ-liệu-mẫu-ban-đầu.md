@@ -50,4 +50,5 @@ Click **Load** để lấy danh sách Profile
 
 ![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/b6ec211d-a84b-41b1-bbc4-4d965b16a4b9)
 
-**Đặt tên** cho nhóm Profile này rồi ấn **Save** để lưu sử dụng
+>>**Đặt tên** cho nhóm Profile này rồi ấn **Save** để lưu sử dụng
+>> Khởi động lại tool để toàn bộ profile vừa lưu load trên tool.
