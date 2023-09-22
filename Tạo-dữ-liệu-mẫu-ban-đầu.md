@@ -63,7 +63,7 @@ Yêu cầu **MỞ** phần mềm **GPM login**, **OMNILOGIN** khi load cũng nh�
 #### Load Profile của  GPM login
 1. Chuẩn bị Profile cần load sang tool **One4All**, tại **tab quản lý nhóm** của **GPM login** đặt số thứ tự nhóm của các Profile cần load qua là **1**
 
-![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/75846c97-a507-4d03-9eca-4ae6a44ec4ee)
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/5376ee84-710f-4bda-8267-e33f55304bf8)
 
 2. Lấy API url tại tab Tài liệu API
 
