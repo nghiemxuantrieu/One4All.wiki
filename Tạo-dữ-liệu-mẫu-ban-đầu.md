@@ -34,7 +34,7 @@ _Khi load các Profile đã cài trên Windows thì không cần thao tác chọ
 
 #### Load với trình duyệt bản Portable
 _Đối với các bàn Portable của trình duyệt, load đường dẫn như sau:_
-_Giả xử file Portable nằm ở **Desktop\List Chrome** (C:\Users\Admin\Desktop\List Chrome)_
+_Giả sử file Portable nằm ở **Desktop\List Chrome** (C:\Users\Admin\Desktop\List Chrome)_
 
 ![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/ac310599-5805-4aec-96cb-c4bec6073a27)
 
