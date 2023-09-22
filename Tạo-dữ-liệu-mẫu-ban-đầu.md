@@ -19,3 +19,5 @@ Tại đây có 2 lựa chọn để load Profiles là sử dụng **DEFAULT **h
 > Folder Path: là thư mục chứa **User Data**
 
 > Execute: là thư mục chứa file lõi trình duyệt: chrome.exe, firefox.exe, msedge.exe
+
+Khi load các Profile đã cài trên Windows thì không cần thao tác chọn các mục này, để mặc định là được. 
