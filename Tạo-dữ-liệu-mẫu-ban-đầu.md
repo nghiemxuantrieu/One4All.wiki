@@ -75,6 +75,17 @@ Yêu cầu **MỞ** phần mềm **GPM login**, **OMNILOGIN** khi load cũng nh�
 
 ![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/d34d6d3c-11d0-4efc-87fc-beb82464e992)
 
+4. Click Load để lấy danh sách Profiles
+
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/7a69f00b-932b-4eb6-831c-d80ddb8703bd)
+
+5. Click Save để lưu danh sách để sử dụng
+
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/a380653c-71f8-4d70-9c8e-daf8e1f40143)
+
+6. Khởi động lại tool để toàn bộ profile vừa lưu load trên tool.
+
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/b70ce1a8-0327-4296-93b9-949f158955f9)
 
 ### Danh sách các Profile đã tạo
 
