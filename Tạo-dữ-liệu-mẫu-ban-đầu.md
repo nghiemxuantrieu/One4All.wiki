@@ -20,4 +20,12 @@ Tại đây có 2 lựa chọn để load Profiles là sử dụng **DEFAULT **h
 
 > Execute: là thư mục chứa file lõi trình duyệt: chrome.exe, firefox.exe, msedge.exe
 
-Khi load các Profile đã cài trên Windows thì không cần thao tác chọn các mục này, để mặc định là được. 
+#### Load với trình duyệt đã cài đặt trên Windows
+
+_Khi load các Profile đã cài trên Windows thì không cần thao tác chọn các mục này, để mặc định là được._ 
+
+>> Chrome Desktop - **Click Load** sẽ cho ra danh sách các profile trên máy > Điền **Tên Profile** sau đó ấn **Save** để sử dụng sau này.
+![image](https://github.com/nghiemxuantrieu/One4All/assets/28993230/bdc18723-b8c4-489d-89cc-517d613deaf0)
+
+
+#### Load với trình duyệt bản Portable
